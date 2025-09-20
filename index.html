@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Viajando </title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+<body>
+ 
+   <header>
+    <img class="img-logo" src="assets/logo/logo 2.png" alt="Logo de avion">
+    <h1> Viajando </h1>
+    <nav>
+        <ul class="ul">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#destino">Destino</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+   </header>
+   
+   <main >
+     <section id="inicio">
+        <h2>Las mejores guías para viajar por siempre</h2>
+        <p>“La vida no se mide por el número de veces que respiramos, sino por los lugares e instantes que nos quitan la respiración”</p>
+        <img class="img-inicio" src="assets/img.inicio/paisaje.png" alt="Imagen de viaje">
+     </section>
+    
+        <h2>Guías</h2>
+     <article class="card-wrapper"> 
+        <div class="card">
+            <img src="./assets/cards/atenas.webp" alt="atenas">
+            <h3>Atenas, Grecia</h3>
+            <p>La capital de Grecia es una ciudad que combina historia antigua con una vibrante vida moderna.</p>
+            <a href="#destino">Saber más</a>
+        </div>      
+        <div class="card">
+            <img src="./assets/cards/ensalada.jpg" alt="Comida">
+            <h3>Comida tipica de Grecia</h3>
+            <p>La gastronomía griega es conocida por su frescura y sabor.</p>
+            <a href="#destino">Saber más</a>
+        </div>      
+     </article>
+
+        <h2>Atenas</h2>
+        <p>Explora los destinos más fascinantes de Atenas con nuestras guías de viaje detalladas.</p>
+
+     <article id="destino" class="gallery-wrapper">   
+        <div><img class="gallery" src="assets/galeria/acropolis.webp" alt="acropolis"></div>
+        <div><img class="gallery" src="assets/galeria/partenon.jpeg" alt="partenon"></div>
+        <div><img class="gallery" src="assets/galeria/cariatides.jpeg" alt="cariatides"></div>
+        <div><img class="gallery" src="assets/galeria/barrio monastiraki.jpeg" alt="monastiraki"></div>
+        <div><img class="gallery" src="assets/galeria/barrio plaka.jpg" alt="palka"></div>
+        <div><img class="gallery" src="assets/galeria/baklava.jpg" alt="baklava"></div>
+        <div><img class="gallery" src="assets/galeria/bougatsa.webp" alt="bougatsa"></div>
+        <div><img class="gallery" src="assets/galeria/loukoumades.jpeg" alt="loukoumades"></div>
+        <div><img class="gallery" src="assets/galeria/musaka.jpeg" alt="musaka"></div>
+
+     </article>
+
+        <section id="contacto" class="contacto">
+            <h2>Dejanos tu opinion</h2>
+            <form action="#">
+            
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required> 
+
+                <label for="telefono">telefono</label>
+                <input type="telephone" id="telefono" name="telefono" required>
+
+                <legend>Preferencia</legend>
+                <label><input type="radio" name="contactPref" value="email" checked> Email</label>
+                <label><input type="radio" name="contactPref" value="telefono"> Teléfono</label>
+
+                <label for="edad">Edad</label>
+                <input type="number" id="edad" name="edad" required>
+                
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+                
+                <button type="submit"><img src="assets/iconos/check.png" alt="enviar"></button>
+                <button type="reset"><img src="assets/iconos/cancel.png" alt="cancelar"></button>
+            </form>
+        </section>
+    </main>   
+</body>
+<footer>Seguinos en nuentas redes
+
+</footer>
+</html>

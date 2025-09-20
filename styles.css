@@ -1,0 +1,82 @@
+*{  margin: 0;
+    padding: 0;}
+
+    body{    font-family: 'Source Code Pro', monospace;
+    color: #333333;
+    font-size: 16px;}
+
+header{    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgb(29, 113, 160) 100%);
+    padding: 5px;
+    color:#030072;} 
+
+.img-logo{    width: 65px;}
+
+nav ul{display: flex;
+    gap: 15px;}
+
+nav ul li{
+    list-style: none;}
+
+nav ul li a{    text-decoration: none;
+    cursor: pointer;
+    color:black ;}
+
+nav ul li a:hover{    background-color: #1d71a0;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+    padding: 5px;
+    border-radius: 13px;} 
+
+main section{   text-align: center ;}
+
+.img-inicio{    width: 100vw;}
+
+h2{text-align: center;}
+
+.card-wrapper{    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 0 10px;}
+
+.card{    background-color: #1d71a0;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 40vw;
+    margin: 10px auto;
+    color: white;}
+
+.card img{    width: 100%;  
+    border-radius: 8px;}
+
+article p {text-align: center;} 
+
+.gallery-wrapper{    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 0 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 15px;}
+
+.gallery{    width: 30vw;
+    border-radius: 8px;}
+
+.contacto{    background-color: #1d71a0;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;}
+
+form{    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;}
+    
