@@ -56,7 +56,7 @@ h2{text-align: center;}
 .card img{    width: 100%;  
     border-radius: 8px;}
 
-article p {text-align: center;} 
+main p {text-align: center;} 
 
 .gallery-wrapper{    display: flex;
     flex-direction: row;
@@ -75,8 +75,14 @@ article p {text-align: center;}
     text-align: center;
     margin-top: 20px;}
 
-form{    display: flex;
+form{   display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
     align-items: center;}
-    
+
+.botones {    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;}
+
+.botones button {   cursor: pointer;}
